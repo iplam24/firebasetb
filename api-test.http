@@ -1,0 +1,9 @@
+### Gửi thông báo test
+POST http://localhost:8080/api/notifications/send
+Content-Type: application/json
+
+{
+  "token": "dPaN4ng5RUKJOhILnrzSt9:APA91bFpTpTFwow13uPcCEv1hbIEvdylHUX5YOHgwctsF2ccKRUd9JVxrWNKA5fDFX_kZsHGZRNV6ohT2gp1XIx8KX1dl8H-c7F8obQ9xfpD9MbRc-J6vX0",
+  "title": "Test Notification",
+  "body": "Đây là thông báo test từ file HTTP request"
+}
